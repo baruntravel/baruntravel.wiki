@@ -1,1 +1,41 @@
-Welcome to the TravelPlan wiki!
+# Travel Plan
+
+---
+
+## Team
+
+- 권기석 [@Kwongiseok](https://github.com/Kwongiseok)
+- 남택훈 [@taekhun](https://github.com/taekhun)
+- 조유신 [@labyu](https://github.com/labyu)
+- 전영인 [@youngyin](https://github.com/youngyin)
+
+---
+
+##Contents
+
+### 📌 기획
+
+-
+-
+-
+
+### 🤝 규칙
+
+- [그라운드 룰](./그라운드-룰)
+- [Git & Github 룰](./깃허브-룰)
+-
+
+### 🛠 기술 스택
+
+- [Frontend 기술 스택](./Frontend-기술-스택)
+- [Backend 기술 스택](./Backend-기술-스택)
+
+### 📜 기록
+
+-
+-
+-
+
+### 🧐 기술 조사
+
+-
