@@ -19,11 +19,6 @@
 -
 -
 
-### 🤝 규칙
-
-- [그라운드 룰](./Ground-Rule)
-- [Git & Github 룰](./Github-Rule)
--
 
 ### 🛠 기술 스택
 
@@ -38,4 +33,11 @@
 
 ### 🧐 기술 조사
 
+-
+
+
+### 🤝 규칙
+
+- [그라운드 룰](./Ground-Rule)
+- [Git & Github 룰](./Github-Rule)
 -
