@@ -40,4 +40,4 @@
 
 - [그라운드 룰](./Ground-Rule)
 - [Git & Github 룰](./Github-Rule)
-- [코드 컨벤션] (./Code-Convention)
+- [코드 컨벤션](./Code-Convention)
