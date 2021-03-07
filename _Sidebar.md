@@ -1,1 +1,1 @@
-- HOme
+# [Home](https://github.com/TravelPlan-Project/TravelPlan/wiki)
