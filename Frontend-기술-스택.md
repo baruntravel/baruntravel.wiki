@@ -1,1 +1,11 @@
-프론트엔드 기술 스택
+
+|**Frontend 기술 스택**|
+|:---:|
+|React|
+|Hooks|
+|module CSS|
+|Recoil|
+|Sock.js|
+|antd|
+|npm|
+|VScode|
