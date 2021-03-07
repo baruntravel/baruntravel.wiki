@@ -8,8 +8,8 @@
 
 ### 🤝 규칙
 
-- [그라운드 룰](./그라운드-룰)
-- [Git & Github 룰](./깃허브-룰)
+- [그라운드 룰](./Ground-Rule)
+- [Git & Github 룰](./Github-Rule)
 -
 
 ### 🛠 기술 스택
