@@ -7,7 +7,6 @@
 - 권기석 [@Kwongiseok](https://github.com/Kwongiseok)
 - 남택훈 [@taekhun](https://github.com/taekhun)
 - 조유신 [@labyu](https://github.com/labyu)
-- 전영인 [@youngyin](https://github.com/youngyin)
 
 ---
 
