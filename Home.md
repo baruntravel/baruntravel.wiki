@@ -27,11 +27,11 @@
 
 ### 📜 기록
 사이트 경로
-localhost:3000/ : 로그인 페이지
-localhost:3000/start : 지역 선택 페이지
-localhost:3000/(id)/routes : 해당 지역의 추천 루트 페이지
-localhost:3000/(id)/places : 해당 지역의 추천 장소 페이지
-localhost:3000/myRoute : 나의 루트 페이지
+- localhost:3000/ : 로그인 페이지
+- localhost:3000/start : 지역 선택 페이지
+- localhost:3000/(id)/routes : 해당 지역의 추천 루트 페이지
+- localhost:3000/(id)/places : 해당 지역의 추천 장소 페이지
+- localhost:3000/myRoute : 나의 루트 페이지
 
 
 ### 🧐 기술 조사
