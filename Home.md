@@ -25,6 +25,9 @@
 - [Backend 기술 스택](./Backend-기술-스택)
 
 ### 📜 기록
+API 문서
+- https://api.baruntravel.me/docs/index.html
+
 사이트 경로
 - localhost:3000/ : 로그인 페이지
 - localhost:3000/start : 지역 선택 페이지
