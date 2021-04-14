@@ -14,8 +14,8 @@
 
 ### 📌 기획
 
--
--
+- figma : https://www.figma.com/file/1NtY9hjGB2ZHWqoQR9cK7p/Travel-Share-초안?node-id=0%3A1
+- lucid : https://lucid.app/lucidchart/invitations/accept/334406e1-6143-434d-9a8e-d082fb9ad0db
 -
 
 
