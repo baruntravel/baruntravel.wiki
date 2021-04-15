@@ -7,7 +7,7 @@
 - 권기석 [@Kwongiseok](https://github.com/Kwongiseok)
 - 남택훈 [@taekhun](https://github.com/taekhun)
 - 조유신 [@labyu](https://github.com/labyu)
-
+- 김동희 [@donup3](https://github.com/donup3)
 ---
 
 ## Contents
