@@ -26,7 +26,7 @@
 
 ### 📜 기록
 프론트 웹페이지
-- https://brauntravel.me
+- https://baruntravel.me/
 
 API 문서
 - https://api.baruntravel.me/docs/index.html
