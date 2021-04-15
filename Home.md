@@ -25,6 +25,9 @@
 - [Backend 기술 스택](./Backend-기술-스택)
 
 ### 📜 기록
+프론트 웹페이지
+- https://brauntravel.me
+
 API 문서
 - https://api.baruntravel.me/docs/index.html
 
