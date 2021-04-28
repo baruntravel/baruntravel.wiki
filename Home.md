@@ -33,11 +33,11 @@ API 문서
 
 사이트 경로
 - https://baruntravel.me/ : 메인 페이지
-- lhttps://baruntravel.me/login : 로그인 페이지
-- localhost:3000/routes : 해당 지역의 추천 루트 페이지
-- localhost:3000/places : 해당 지역의 추천 장소 페이지
-- localhost:3000/myRoute : 나의 루트 페이지
-- localhost:3000/:id/place/detail : 장소 상세 화면
+- https://baruntravel.me/login : 로그인 페이지
+- https://baruntravel.me/routes : 해당 지역의 추천 루트 페이지
+- https://baruntravel.me/places : 해당 지역의 추천 장소 페이지
+- https://baruntravel.me/myRoute : 나의 루트 페이지
+- https://baruntravel.me/:id/place/detail : 장소 상세 화면
 
 ### 🧐 기술 조사
 
