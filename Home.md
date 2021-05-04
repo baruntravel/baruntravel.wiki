@@ -16,7 +16,6 @@
 
 - figma : https://www.figma.com/proto/AZPEhoaJVy5IQVbEpYUYu1/BarunTravel?node-id=86%3A80&scaling=scale-down&page-id=0%3A1
 - lucid : https://lucid.app/lucidchart/invitations/accept/334406e1-6143-434d-9a8e-d082fb9ad0db
--
 
 
 ### 🛠 기술 스택
@@ -34,10 +33,11 @@ API 문서
 사이트 경로
 - https://baruntravel.me/ : 메인 페이지
 - https://baruntravel.me/login : 로그인 페이지
-- https://baruntravel.me/routes : 해당 지역의 추천 루트 페이지
-- https://baruntravel.me/places : 해당 지역의 추천 장소 페이지
+- https://baruntravel.me/route : 루트 페이지
+- https://baruntravel.me/route/:id : 루트 상세페이지
+- https://baruntravel.me/place : 추천 장소 페이지
+- https://baruntravel.me/place/:id : 추천 장소 상세페이지
 - https://baruntravel.me/myRoute : 나의 루트 페이지
-- https://baruntravel.me/:id/place/detail : 장소 상세 화면
 
 ### 🧐 기술 조사
 
