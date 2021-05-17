@@ -36,7 +36,7 @@ API 문서
 - https://baruntravel.me/route : 루트 페이지
 - https://baruntravel.me/route/:id : 루트 상세페이지
 - https://baruntravel.me/place : 추천 장소 페이지
-- https://baruntravel.me/place/:id : 추천 장소 상세페이지
+- https://baruntravel.me/place/:id : 장소 상세페이지
 - https://baruntravel.me/myRoute : 나의 루트 페이지
 
 ### 🧐 기술 조사
